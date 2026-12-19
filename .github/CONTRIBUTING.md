@@ -22,7 +22,7 @@ Thanks for taking the time to contribute.
 5. Add or update tests when behavior changes.
 6. Run the checks defined by the project (lint, typecheck, tests). See the
    `README.md` and the project configuration for the exact commands.
-7. Commit using [Conventional Commits](https://www.conventionalcommits.org/):
+7. Commit using [Conventional Commits](https://conventionalcommits.org):
    `feat: add ...`, `fix: handle ...`, `docs: update ...`, `chore: bump ...`.
 
 ## Pull requests

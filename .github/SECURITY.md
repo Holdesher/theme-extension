@@ -20,8 +20,8 @@ discussion, or pull request that describes the vulnerability.
 
 1. **Preferred:** use the repository's **Security** tab → **Report a
    vulnerability** (GitHub Security Advisory).
-2. **Fallback:** email [holdesher@ro.ru](mailto:holdesher@ro.ru) with the
-   subject `Security: <repository name>`.
+2. **Fallback:** email <holdesher@ro.ru> with the subject
+   `Security: <repository name>`.
 
 Include in your report:
 

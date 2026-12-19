@@ -10,7 +10,7 @@ Thanks for using this project. Before opening an issue:
 
 ## Contact
 
-- Email: [holdesher@ro.ru](mailto:holdesher@ro.ru)
+- Email: <holdesher@ro.ru>
 - Issues: use the repository's issue tracker
 
 When contacting us, include the project name, version, and steps to reproduce
