@@ -1,8 +1,29 @@
-code/**
+# ide
+.idea/
+.vscode/
+**/.DS_Store
+
+# build
+out/
 *.vsix
-.git/**
-.github/**
-.husky/**
-node_modules/**
-.env
-.env.example
+**/*.log
+
+# secrets
+**/.env
+**/.env.*
+
+# dependencies
+node_modules/
+package-lock.json
+
+# repository
+.git/
+.github/
+.gitignore
+.husky/
+
+# development
+.nvmrc
+code/
+scripts/
+test/

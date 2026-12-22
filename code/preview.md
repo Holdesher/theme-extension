@@ -4,7 +4,7 @@
 
 ## Highlights
 
-- **Bold text** and *italic text*
+- **Bold text** and _italic text_
 - `inline code` and [links](https://code.visualstudio.com)
 - ~~Strikethrough~~ and `#61dafb`
 

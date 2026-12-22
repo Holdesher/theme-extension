@@ -1,5 +1,3 @@
-/* Checkout file */
-
 type User = {
 	id: number;
 	name: string;

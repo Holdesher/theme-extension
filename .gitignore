@@ -5,10 +5,13 @@
 **/.DS_Store
 
 # build
+out/
 *.vsix
 
 # secrets
 .env
+.env.*
+!.env.example
 
 # dependencies
 node_modules/

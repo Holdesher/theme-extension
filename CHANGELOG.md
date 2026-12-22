@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.0.23] - 2026-12-22
+
+- Fixed CSS ID selectors and named colors, C# labels and JSON literal highlighting.
+- Removed duplicate TextMate selectors and corrected overview ruler color keys.
+- Improved contrast for hovered buttons, inactive icons, Peek descriptions,
+  Markdown quotes and links in comments.
+- Updated the build tools and documented the Node.js and npm versions.
+- Added automated tests and VSIX builds before push and in GitHub Actions.
+- Excluded local settings and environment files from the VSIX.
+- Added Open VSX package and response checks, with support for `OVSX_PAT` and legacy `OVSX_TOKEN`.
+
 ## [0.0.22] - 2026-09-29
 
 - Added Open VSX namespace and publishing commands.

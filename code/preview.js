@@ -1,5 +1,3 @@
-/* Preview file */
-
 var varExample = true && false;
 let letExample = true || false;
 const constExample = !true;
@@ -23,6 +21,7 @@ for (let i = 0; i < 5; i++) {
 function functionExample() {
 	return 'function example';
 }
+
 const arrowFunction = () => 'arrow function';
 
 try {
@@ -37,11 +36,14 @@ class ClassExample {
 	constructor() {
 		this.property = 'class';
 	}
+
 	static staticMethod() {
 		return 'static method';
 	}
 }
+
 const instance = new ClassExample();
+
 console.log(instance.property);
 console.log(ClassExample.staticMethod());
 
@@ -53,5 +55,7 @@ async function asyncExample() {
 function* generatorExample() {
 	yield 'yield';
 }
+
 const generator = generatorExample();
+
 console.log(generator.next().value);

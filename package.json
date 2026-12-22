@@ -8,7 +8,7 @@
 		"url": "https://github.com/Holdesher/theme"
 	},
 	"type": "module",
-	"version": "0.0.22",
+	"version": "0.0.23",
 	"engines": {
 		"vscode": "^1.99.0"
 	},
@@ -21,7 +21,7 @@
 		"theme": "dark"
 	},
 	"icon": "assets/images/logo.png",
-	"license": "LICENSE",
+	"license": "Apache-2.0",
 	"author": {
 		"name": "holdesher",
 		"url": "https://github.com/holdesher",
@@ -47,7 +47,7 @@
 		"cyan",
 		"developer theme"
 	],
-	"homepage": "https://github.com/Holdesher/theme/blob/main/readme.md",
+	"homepage": "https://github.com/Holdesher/theme/blob/main/README.md",
 	"pricing": "Free",
 	"qna": false,
 	"contributes": {
@@ -60,15 +60,20 @@
 		]
 	},
 	"scripts": {
+		"prepare": "husky",
+		"test": "node --test",
 		"build": "vsce package",
+		"check": "npm test && npm run build",
 		"clear": "rm -rf *.vsix",
-		"ovsx:namespace": "dotenv -e .env -- sh -c 'ovsx create-namespace kah3vich -p \"$OVSX_TOKEN\"'",
-		"ovsx:publish": "dotenv -e .env -- sh -c 'ovsx publish holdesher-0.0.22.vsix -p \"$OVSX_TOKEN\"'",
-		"ovsx:publish:build": "npm run build && npm run ovsx:publish"
+		"ovsx:namespace": "dotenv --no-expand -e .env -- node scripts/ovsx.js namespace",
+		"ovsx:publish": "dotenv --no-expand -e .env -- node scripts/ovsx.js publish",
+		"ovsx:publish:build": "npm run check && npm run ovsx:publish"
 	},
 	"devDependencies": {
-		"@vscode/vsce": "^4.0.0",
-		"dotenv-cli": "^8.0.0",
-		"ovsx": "^0.10.7"
-	}
+		"@vscode/vsce": "^4.1.1",
+		"dotenv-cli": "^11.1.0",
+		"husky": "^9.1.7",
+		"yauzl": "^3.4.0"
+	},
+	"packageManager": "npm@11.21.3"
 }

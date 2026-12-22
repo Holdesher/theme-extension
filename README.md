@@ -24,17 +24,23 @@
 
 ## Palette
 
-| Scope                       | HEX       |
-| --------------------------- | --------- |
-| Background                  | `#20232A` |
-| Secondary background        | `#181A1F` |
-| Primary foreground          | `#FFFFFF` |
-| Accent/primary action color | `#61DAFB` |
-| Active/hover states         | `#353A45` |
-| Secondary text              | `#7F848E` |
-| Tertiary text               | `#5C6370` |
+| Scope                                | HEX       |
+| ------------------------------------ | --------- |
+| Background                           | `#20232A` |
+| Secondary background                 | `#181A1F` |
+| Primary foreground                   | `#FFFFFF` |
+| Accent/primary action color          | `#61DAFB` |
+| Active/hover states                  | `#353A45` |
+| Button hover background              | `#45B9DC` |
+| Inactive icons and Peek descriptions | `#9DA5B4` |
+| Markdown quotes                      | `#B4BCCB` |
+| Secondary text                       | `#7F848E` |
+| Tertiary text                        | `#5C6370` |
 
 ## Local
+
+Use Node.js 26.15.1 and npm 11.21.3. Run `npm ci` to install dependencies,
+then `npm run check` to test the theme and build the VSIX.
 
 - [License](LICENSE)
 - [Changelog](CHANGELOG.md)

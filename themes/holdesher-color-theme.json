@@ -157,7 +157,7 @@
 			"name": "Comment Markup Link",
 			"scope": "comment markup.link",
 			"settings": {
-				"foreground": "#5c6370"
+				"foreground": "#61dafb"
 			}
 		},
 		{
@@ -315,8 +315,8 @@
 			}
 		},
 		{
-			"name": "CSS/SCSS/LESS Operators",
-			"scope": "keyword.operator.css,keyword.operator.scss,keyword.operator.less",
+			"name": "CSS/SCSS Operators",
+			"scope": "keyword.operator.css,keyword.operator.scss",
 			"settings": {
 				"foreground": "#56b6c2"
 			}
@@ -336,10 +336,10 @@
 			}
 		},
 		{
-			"name": "css attribute-name.id",
-			"scope": "support.constant.color.w3c-standard-color-name.css",
+			"name": "CSS ID selectors",
+			"scope": "entity.other.attribute-name.id.css",
 			"settings": {
-				"foreground": "#3DD9C8"
+				"foreground": "#3dd9c8"
 			}
 		},
 		{
@@ -351,7 +351,7 @@
 		},
 		{
 			"name": "js/ts module",
-			"scope": "support.module.node,support.type.object.module,support.module.node",
+			"scope": "support.module.node,support.type.object.module",
 			"settings": {
 				"foreground": "#e5c07b"
 			}
@@ -380,8 +380,6 @@
 		{
 			"name": "js/ts Keyword",
 			"scope": [
-				"keyword.operator.expression.instanceof",
-				"keyword.operator.new",
 				"keyword.operator.ternary",
 				"keyword.operator.optional",
 				"keyword.operator.expression.keyof"
@@ -406,7 +404,7 @@
 		},
 		{
 			"name": "js console function",
-			"scope": "entity.name.function,support.function.console",
+			"scope": "support.function.console",
 			"settings": {
 				"foreground": "#61dafb"
 			}
@@ -687,7 +685,7 @@
 			}
 		},
 		{
-			"name": "Control Elements",
+			"name": "Control elements and LESS operators",
 			"scope": "control.elements, keyword.operator.less",
 			"settings": {
 				"foreground": "#d19a66"
@@ -971,13 +969,6 @@
 			}
 		},
 		{
-			"name": "[VSCODE-CUSTOM] Markdown Punctuation Definition Link",
-			"scope": "punctuation.definition.metadata.markdown",
-			"settings": {
-				"foreground": "#e06c75"
-			}
-		},
-		{
 			"name": "[VSCODE-CUSTOM] Markdown Underline Link/Image",
 			"scope": "markup.underline.link.markdown,markup.underline.link.image.markdown",
 			"settings": {
@@ -1014,7 +1005,7 @@
 		},
 		{
 			"name": "[VSCODE-CUSTOM] Asciidoc underline link",
-			"scope": "markup.link.asciidoc,markup.other.url.asciidoc",
+			"scope": "markup.link.asciidoc",
 			"settings": {
 				"foreground": "#c678dd"
 			}
@@ -1030,12 +1021,12 @@
 			"name": "Regular Expressions",
 			"scope": "string.regexp",
 			"settings": {
-				"foreground": "#56b6c2"
+				"foreground": "#e06c75"
 			}
 		},
 		{
 			"name": "Embedded",
-			"scope": "punctuation.section.embedded, variable.interpolation",
+			"scope": "variable.interpolation",
 			"settings": {
 				"foreground": "#e06c75"
 			}
@@ -1117,8 +1108,8 @@
 			}
 		},
 		{
-			"name": "Source Json Meta Structure Dictionary Json > Constant Language Json,source Json Meta Structure Array Json > Constant Language Json",
-			"scope": "source.json meta.structure.dictionary.json > constant.language.json,source.json meta.structure.array.json > constant.language.json",
+			"name": "JSON booleans and null",
+			"scope": "constant.language.json",
 			"settings": {
 				"foreground": "#56b6c2"
 			}
@@ -1209,7 +1200,7 @@
 		},
 		{
 			"name": "php function-resets",
-			"scope": "punctuation.definition.parameters.begin.bracket.round.php,punctuation.definition.parameters.end.bracket.round.php,punctuation.separator.delimiter.php,punctuation.section.scope.begin.php,punctuation.section.scope.end.php,punctuation.terminator.expression.php,punctuation.definition.arguments.begin.bracket.round.php,punctuation.definition.arguments.end.bracket.round.php,punctuation.definition.storage-type.begin.bracket.round.php,punctuation.definition.storage-type.end.bracket.round.php,punctuation.definition.array.begin.bracket.round.php,punctuation.definition.array.end.bracket.round.php,punctuation.definition.begin.bracket.round.php,punctuation.definition.end.bracket.round.php,punctuation.definition.begin.bracket.curly.php,punctuation.definition.end.bracket.curly.php,punctuation.definition.section.switch-block.end.bracket.curly.php,punctuation.definition.section.switch-block.start.bracket.curly.php,punctuation.definition.section.switch-block.begin.bracket.curly.php,punctuation.definition.section.switch-block.end.bracket.curly.php",
+			"scope": "punctuation.definition.parameters.begin.bracket.round.php,punctuation.definition.parameters.end.bracket.round.php,punctuation.separator.delimiter.php,punctuation.section.scope.begin.php,punctuation.section.scope.end.php,punctuation.terminator.expression.php,punctuation.definition.arguments.begin.bracket.round.php,punctuation.definition.arguments.end.bracket.round.php,punctuation.definition.storage-type.begin.bracket.round.php,punctuation.definition.storage-type.end.bracket.round.php,punctuation.definition.array.begin.bracket.round.php,punctuation.definition.array.end.bracket.round.php,punctuation.definition.begin.bracket.round.php,punctuation.definition.end.bracket.round.php,punctuation.definition.begin.bracket.curly.php,punctuation.definition.end.bracket.curly.php,punctuation.definition.section.switch-block.start.bracket.curly.php,punctuation.definition.section.switch-block.begin.bracket.curly.php,punctuation.definition.section.switch-block.end.bracket.curly.php",
 			"settings": {
 				"foreground": "#ffffff"
 			}
@@ -1637,8 +1628,7 @@
 				"support.type.sampler.hlsl",
 				"support.type.object.hlsl",
 				"support.type.object.rw.hlsl",
-				"support.type.fx.hlsl",
-				"support.type.object.hlsl"
+				"support.type.fx.hlsl"
 			],
 			"settings": {
 				"foreground": "#c678dd"
@@ -1762,18 +1752,14 @@
 		},
 		{
 			"name": "Markdown underscore-style headers",
-			"scope": [
-				"entity.name.label.cs",
-				"markup.heading.setext.1.markdown",
-				"markup.heading.setext.2.markdown"
-			],
+			"scope": ["markup.heading.setext.1.markdown", "markup.heading.setext.2.markdown"],
 			"settings": {
 				"foreground": "#e06c75"
 			}
 		},
 		{
 			"name": "meta.brace.square",
-			"scope": [" meta.brace.square"],
+			"scope": ["meta.brace.square"],
 			"settings": {
 				"foreground": "#ffffff"
 			}
@@ -1789,7 +1775,7 @@
 			"name": "[VSCODE-CUSTOM] Markdown Quote",
 			"scope": "markup.quote.markdown",
 			"settings": {
-				"foreground": "#5c6370"
+				"foreground": "#b4bccb"
 			}
 		},
 		{
@@ -1920,12 +1906,6 @@
 			}
 		},
 		{
-			"scope": ["string.regexp"],
-			"settings": {
-				"foreground": "#e06c75"
-			}
-		},
-		{
 			"scope": ["log.info"],
 			"settings": {
 				"foreground": "#98c379"
@@ -1994,7 +1974,7 @@
 		"actionBar.toggledBackground": "#525761",
 		"activityBar.background": "#20232a",
 		"activityBar.foreground": "#d7dae0",
-		"activityBar.inactiveForeground": "#ffffff35",
+		"activityBar.inactiveForeground": "#9da5b4",
 		"activityBar.border": "#61dafb",
 		"activityBar.activeBackground": "#353a45",
 		"activityBarBadge.background": "#61dafb",
@@ -2005,10 +1985,10 @@
 
 		"button.background": "#61dafb",
 		"button.foreground": "#20232a",
-		"button.hoverBackground": "#61dafb50",
+		"button.hoverBackground": "#45b9dc",
 		"button.secondaryBackground": "#61dafb",
 		"button.secondaryForeground": "#20232a",
-		"button.secondaryHoverBackground": "#61dafb50",
+		"button.secondaryHoverBackground": "#45b9dc",
 
 		"checkbox.border": "#61dafb",
 		"checkbox.background": "#20232a",
@@ -2072,7 +2052,6 @@
 		"editorCursor.background": "#ffffffc9",
 		"editorCursor.foreground": "#528bff",
 		"editorError.foreground": "#c24038",
-		"editorGroup.background": "#181a1f",
 		"editorGroup.border": "#181a1f",
 		"editorGroupHeader.border": "#61dafb",
 		"editorGroupHeader.tabsBorder": "#61dafb",
@@ -2094,9 +2073,9 @@
 		"editorLineNumber.activeForeground": "#ffffff",
 		"editorLineNumber.foreground": "#667187",
 		"editorMarkerNavigation.background": "#20232a",
-		"editorOverviewRuler.addedBackground": "#109868",
-		"editorOverviewRuler.deletedBackground": "#9A353D",
-		"editorOverviewRuler.modifiedBackground": "#948B60",
+		"editorOverviewRuler.addedForeground": "#109868",
+		"editorOverviewRuler.deletedForeground": "#9A353D",
+		"editorOverviewRuler.modifiedForeground": "#948B60",
 		"editorRuler.foreground": "#ffffff26",
 		"editorSuggestWidget.background": "#20232a",
 		"editorSuggestWidget.border": "#181a1f",
@@ -2171,7 +2150,7 @@
 		"peekViewResult.selectionBackground": "#3399ff33",
 		"peekViewResult.selectionForeground": "#ffffff",
 		"peekViewTitle.background": "#20232a",
-		"peekViewTitleDescription.foreground": "#ffffff35",
+		"peekViewTitleDescription.foreground": "#9da5b4",
 		"peekViewTitleLabel.foreground": "#ffffff",
 		"peekViewResult.background": "#22262b",
 
