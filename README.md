@@ -39,9 +39,6 @@
 
 ## Local
 
-Use Node.js 26.15.1 and npm 11.21.3. Run `npm ci` to install dependencies,
-then `npm run check` to test the theme and build the VSIX.
-
 - [License](LICENSE)
 - [Changelog](CHANGELOG.md)
 - [Contributing](.github/CONTRIBUTING.md)
